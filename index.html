@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head><meta charset="utf-8"><title>Magazine Lasmar — Callback</title></head>
+<body style="font-family:sans-serif;text-align:center;padding:40px">
+<h2>Magazine Lasmar</h2>
+<p>Página de retorno do aplicativo Postador de Ofertas.</p>
+<p id="msg">Se você chegou aqui após autorizar, copie o endereço completo desta página e cole no script. Não compartilhe esse código com ninguém.</p>
+<script>
+var q=new URLSearchParams(location.search);
+if(q.get('code'))document.getElementById('msg').textContent='Autorização recebida. Copie o endereço completo da barra do navegador e cole no script. Não compartilhe.';
+</script>
+</body>
+</html>
